@@ -1,4 +1,3 @@
-Welcome to the Baphometricas wiki!
 # GESTÃO DE REQUISITOS
 
 ## Apresentação
