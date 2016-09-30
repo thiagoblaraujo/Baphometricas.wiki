@@ -9,7 +9,7 @@
 ## Definição da Arquitetura de Software
 
 
-## Descrição da Técnologia
+## Descrição da Tecnologia
 
 
 ## Telas do Sistema
