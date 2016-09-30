@@ -6,6 +6,7 @@ A análise de ponto de função (APF) tem sido cada vez mais utilizada para a re
 ##Especificação dos Requisitos
 
 
+
 ##Diagramas
 
 ![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/Baphometrica_CasosDeUso.jpg)
