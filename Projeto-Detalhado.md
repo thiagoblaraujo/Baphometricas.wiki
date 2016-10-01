@@ -25,7 +25,7 @@ Protótipo da tela de login:
 ![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/Tela_login.jpg)
 
 Protótipo da tela de Boas Vindas:
-https://github.com/thiagoblaraujo/Baphometricas/blob/master/Tela_BoasVindas.jpg
+![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/Tela_BoasVindas.jpg)
 
 
 ## Descrição dos Padrões de Projeto utilizados
