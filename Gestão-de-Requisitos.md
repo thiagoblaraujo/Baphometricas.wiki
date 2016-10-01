@@ -5,8 +5,17 @@ A análise de ponto de função (APF) tem sido cada vez mais utilizada para a re
 
 ##Especificação dos Requisitos
 
+RQ001: Eu como analista preciso me loggar ao sistema para poder realizar meu trabalho de contagem.
+
+RQ002: Eu como analista preciso cadastrar as empresas as quais presto serviço para poder realizar as contagens conforme definido em cada contrato, seguindo um fator de equivalência específico.
+
+RQ003: Eu como analista preciso gerar o relatório da contagem do projeto para reportar o tamanho/valor do meu projeto.
+
+RQ004: Eu como analista preciso cadastrar as entidades presentes em cada sistema que opero para manter a fronteira da aplicação consistente em minhas contagens.
 
 
 ##Diagramas
 
 ![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/Baphometrica_CasosDeUso.jpg)
+
+![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/DiagramaDeClasse_simples.jpg)
