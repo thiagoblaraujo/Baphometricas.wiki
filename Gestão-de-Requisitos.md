@@ -13,6 +13,8 @@ RQ003: Eu como analista preciso gerar o relatório da contagem do projeto para r
 
 RQ004: Eu como analista preciso cadastrar as entidades presentes em cada sistema que opero para manter a fronteira da aplicação consistente em minhas contagens.
 
+RQ005: Eu como analista preciso realizar a contagem dos meus projetos para atender a especificação do contrato de software.
+
 
 ##Diagramas
 
