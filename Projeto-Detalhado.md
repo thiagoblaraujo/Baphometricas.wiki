@@ -21,6 +21,11 @@ Os seguintes frameworks serão utilizados:
 
 ## Telas do Sistema
 
+Protótipo da tela de login:
+![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/Tela_login.jpg)
+
+Protótipo da tela de Boas Vindas:
+
 
 
 ## Descrição dos Padrões de Projeto utilizados
