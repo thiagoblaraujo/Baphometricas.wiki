@@ -7,7 +7,7 @@
 Analista: Analista de Sistemas que deve realizar a medição (em Pontos de Função) de seus projetos.
 
 ## Definição da Arquitetura de Software
-Para este trabalho, será utilizada a arquitetura MVC (Model-View-Controller), uma vez que a intenção é que o sistema seja um software livre que possa se adequar a várias empresas, sendo assim, alterações feitas no layout não afetam a manipulação de dados.
+Para este trabalho, será utilizada a arquitetura MVC (Model-View-Controller), sendo assim, alterações feitas na camada de visão do usuário não afeta a manipulação de dados.
 
 ## Descrição da Tecnologia
 
