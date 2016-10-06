@@ -5,6 +5,13 @@
 
 ## Personas
 Analista: Analista de Sistemas que deve realizar a medição (em Pontos de Função) de seus projetos.
+Empresa de Desenvolvimento de Software: Empresa que utilizará o sistema para contar seus projetos de desenvolvimento e manutenção de software.
+Empresa Contratante:
+Desenvolvedor:
+Analista de Teste:
+
+
+
 
 ## Definição da Arquitetura de Software
 Para este trabalho, será utilizada a arquitetura MVC (Model-View-Controller), sendo assim, alterações feitas na camada de visão do usuário não afeta a manipulação de dados.
