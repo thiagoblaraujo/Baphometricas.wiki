@@ -20,4 +20,3 @@ RQ005: Eu como analista preciso realizar a contagem dos meus projetos para atend
 
 ![](https://github.com/thiagoblaraujo/Baphometricas/blob/master/Baphometrica_CasosDeUso.jpg)
 
-![](https://ahttps://github.com/thiagoblaraujo/Baphometricas/blob/master/Baphometricas_Diagrama%20de%20Classes.png)
