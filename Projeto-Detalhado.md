@@ -5,12 +5,14 @@
 
 ## Personas
 Analista: Analista de Sistemas que deve realizar a medição (em Pontos de Função) de seus projetos.
+
 Empresa de Desenvolvimento de Software: Empresa que utilizará o sistema para contar seus projetos de desenvolvimento e manutenção de software.
-Empresa Contratante:
-Desenvolvedor:
-Analista de Teste:
 
+Empresa Contratante: Empresa a qual presta-se serviço de software, utilizando o ponto de função para determinar o custo dos projetos.
 
+Desenvolvedor: Responsável por desenvolver o sistema Baphométricas.
+
+Analista de Teste: Responsável por testar o sistema Baphométricas para verificar a conformidade do sistema com o que é esperado.
 
 
 ## Definição da Arquitetura de Software
